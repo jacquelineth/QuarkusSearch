@@ -28,7 +28,7 @@ import org.javatb.util.*;
 /**
  * This class handles the persistence, in the user preferences, of the
  * on-screen location and size of a frame.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class FramePersistenceHandler implements Persistable {
   /**

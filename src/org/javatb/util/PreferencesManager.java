@@ -24,7 +24,7 @@ import org.slf4j.*;
 
 /**
  * Utility class to manage persistence of application properties or values through the preferences API.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class PreferencesManager
 {

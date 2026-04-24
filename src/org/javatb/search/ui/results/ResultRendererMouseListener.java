@@ -30,7 +30,7 @@ import org.slf4j.*;
 /**
  * Mouse listener for search results list.
  * Processes mouse events to perform default actions or display popup menus.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class ResultRendererMouseListener extends MouseAdapter
 {

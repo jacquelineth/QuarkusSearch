@@ -26,7 +26,7 @@ import javax.swing.table.DefaultTableCellRenderer;
 
 /**
  * Table cell renderer used to render the alignment of cell values in the table.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class ResultTableCellRenderer extends DefaultTableCellRenderer
 {

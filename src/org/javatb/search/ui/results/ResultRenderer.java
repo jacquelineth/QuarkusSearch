@@ -26,7 +26,7 @@ import org.javatb.search.SearchElement;
 
 /**
  * A generic interface encapsulating the UI component holding the search results.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public interface ResultRenderer
 {

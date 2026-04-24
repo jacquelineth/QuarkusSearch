@@ -27,7 +27,7 @@ import org.javatb.search.SearchElement;
 
 /**
  * 
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class ResultTableModel extends AbstractTableModel {
   /**

@@ -26,7 +26,7 @@ import javax.swing.text.BadLocationException;
 
 /**
  * Abstract implementation of an auto-completion popup window for text fields.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public abstract class AutoCompleter {
   /**

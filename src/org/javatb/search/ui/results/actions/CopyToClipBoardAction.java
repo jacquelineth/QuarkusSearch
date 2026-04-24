@@ -29,7 +29,7 @@ import org.javatb.search.ui.results.ResultRenderer;
 
 /**
  * Action for copying the selected results to the system clipboard.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class CopyToClipBoardAction extends AbstractResultAction
 {

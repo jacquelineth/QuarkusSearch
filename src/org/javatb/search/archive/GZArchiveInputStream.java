@@ -26,7 +26,7 @@ import org.apache.commons.compress.compressors.gzip.GzipCompressorInputStream;
 
 /**
  * 
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class GZArchiveInputStream extends ArchiveInputStream
 {

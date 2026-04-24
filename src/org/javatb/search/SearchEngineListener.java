@@ -21,7 +21,7 @@ import java.util.EventListener;
 
 /**
  * Listener interface for receiving event notifications  from the search engine.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public interface SearchEngineListener extends EventListener
 {

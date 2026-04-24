@@ -26,7 +26,7 @@ import java.util.logging.*;
  * This log formatter provies a nicer formatting than the default simple formatter of the JDK.<br>
  * Records are formatted with this format:<br>
  * yyyy-MM-dd HH:mm:ss.SSS [&lt;log_level&gt;][&lt;class_fqn&gt;.&lt;method&gt;()] &lt;message&gt;
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class NiceLogFormatter extends Formatter
 {

@@ -29,7 +29,7 @@ import org.slf4j.*;
  * Utility class to search specific files in a file folder, a zip-compatible archive or a set of archives.<br>
  * Obtaining the search results is done as an event-driven operation.<br>
  * You have to register a listener to be notified of all search events.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class SearchEngine {
   /**

@@ -21,7 +21,7 @@ package org.javatb.util;
 /**
  * Handles an eumeration of the supported configuration properties
  * and their default values.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public enum ConfigurationProperty {
   /**

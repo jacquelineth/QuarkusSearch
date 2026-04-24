@@ -30,7 +30,7 @@ import org.slf4j.*;
 
 /**
  * This class provides a set of utility methods for reading, writing and manipulating files.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public final class FileUtils
 {

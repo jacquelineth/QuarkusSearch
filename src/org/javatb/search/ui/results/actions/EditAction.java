@@ -28,7 +28,7 @@ import org.javatb.util.FileUtils;
 
 /**
  * Action for editing the selected results using their associated applications.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class EditAction extends AbstractResultAction
 {

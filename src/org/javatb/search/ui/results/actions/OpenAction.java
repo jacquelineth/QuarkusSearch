@@ -28,7 +28,7 @@ import org.javatb.util.FileUtils;
 
 /**
  * Action for opening the selected results using their associated applications.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class OpenAction extends AbstractResultAction
 {

@@ -21,7 +21,7 @@ import java.util.Map;
 
 /**
  * Interface for all objects who want their state persisted as preferences.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public interface Persistable
 {

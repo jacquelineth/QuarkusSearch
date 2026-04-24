@@ -27,7 +27,7 @@ import org.javatb.util.*;
  * Implementation of an AutoCompleter that persists the {@link org.javatb.search.ui.SortedPersistedAutoCompleter#MAX_ITEMS MAX_ITEMS}
  * most recently used items.<br>
  * Items are persisted using the Java preferences APIs.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class SortedPersistedAutoCompleter extends AutoCompleter implements Persistable
 {

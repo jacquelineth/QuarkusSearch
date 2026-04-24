@@ -24,7 +24,7 @@ import javax.swing.*;
 
 /**
  * Color theme for the UI.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class Theme
 {

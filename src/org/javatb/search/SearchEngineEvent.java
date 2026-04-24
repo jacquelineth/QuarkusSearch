@@ -21,7 +21,7 @@ import java.util.EventObject;
 
 /**
  * Event class for events generated during a search.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class SearchEngineEvent extends EventObject
 {

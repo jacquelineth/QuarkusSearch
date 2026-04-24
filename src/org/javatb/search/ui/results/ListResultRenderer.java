@@ -28,7 +28,7 @@ import org.javatb.search.ui.UILauncher;
 
 /**
  * This implementation renders the results in a {@link JList}.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class ListResultRenderer implements ResultRenderer
 {

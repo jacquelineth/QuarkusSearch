@@ -28,7 +28,7 @@ import org.javatb.search.ui.results.ResultRenderer;
  * Abstract superclass for all actions related to the list of search results.
  * The intent of this class is to abstract all its subclasses (actions) from the component to which they apply.
  * This allows, for instance, writing the same code whether the component is a JList or a JTable.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public abstract class AbstractResultAction extends AbstractAction
 {

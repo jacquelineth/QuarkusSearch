@@ -22,7 +22,7 @@ import org.slf4j.*;
 
 /**
  * This class provides a set of utility methods for manipulating Strings.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public final class StringUtils {
   /**

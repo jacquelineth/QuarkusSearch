@@ -28,7 +28,7 @@ import org.slf4j.*;
 /**
  * This class handles loading and retrieving the properties defined in the
  * "config/config.properties" configuration file.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class Configuration {
   /**

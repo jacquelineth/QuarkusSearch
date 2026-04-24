@@ -28,7 +28,7 @@ import org.javatb.util.*;
 /**
  * This class handles the persistence, in the user preferences, of the
  * widths of the columns of a {@link JTable}.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class TablePersistenceHandler implements Persistable {
   /**

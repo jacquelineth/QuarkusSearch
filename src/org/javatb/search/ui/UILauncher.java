@@ -33,7 +33,7 @@ import org.javatb.util.*;
 
 /**
  * Main class for the JavaSearch UI.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class UILauncher
 {

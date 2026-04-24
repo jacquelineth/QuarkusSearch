@@ -29,7 +29,7 @@ import org.javatb.search.SearchElement;
 
 /**
  * This implementation renders the results in a {@link JTable}.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class TableResultRenderer implements ResultRenderer
 {

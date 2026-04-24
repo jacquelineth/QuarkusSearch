@@ -34,7 +34,7 @@ import java.util.*;
  * This implementation provides a means to leave the additional rendering constructs
  * in separate files, with the double benefit of making the doc easier to author, read and maintain,
  * and making it possible to reuse the visual effects easily.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class HtmlDocGenerator
 {

@@ -24,7 +24,7 @@ import java.util.zip.ZipEntry;
 /**
  * Descriptor class for a file, folder or archive entry.
  * Objects of this class are immutable.
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public class SearchElement implements Serializable
 {

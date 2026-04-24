@@ -20,7 +20,7 @@ package org.javatb.search.archive;
 
 /**
  * 
- * @author Laurent Cohen
+ * @author Thierry Jacqueline
  */
 public interface PluggableArchive
 {
